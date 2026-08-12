@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #14181c;
+  --color-ink-soft: #1d2227;
+  --color-stone: #ede9e2;
+  --color-stone-dim: #d9d3c7;
+  --color-brass: #ac8a55;
+  --color-brass-bright: #cba86a;
+  --color-slate: #767d82;
+
+  --font-serif: "Fraunces", serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@keyframes pulse-line {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 1; }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
